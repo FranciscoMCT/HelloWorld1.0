@@ -1,3 +1,3 @@
 <?php
 
-echo "Hello World! 1.5";
+echo "Hello World! 1.6";
